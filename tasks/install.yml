@@ -98,7 +98,7 @@
     postgres_backup_restart_necessary: >-
       {{
         postgres_backup_support_files_result.changed | default(false)
-        or postgres_backup_systemd_service_result.changed | default(false)
         or postgres_backup_container_image_pull_result_ansible_module.changed | default(false)
         or postgres_backup_container_image_pull_result_command.changed | default(false)
+        or postgres_backup_systemd_service_result.changed | default(false)
       }}
