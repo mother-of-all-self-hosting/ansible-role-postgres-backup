@@ -57,7 +57,7 @@
         get_checksum: false
       register: postgres_backup_container_staleness_file_stat_results
       loop:
-        - "{{ postgres_backup_config_path }}/env"
+        - "{{ postgres_backup_base_path }}/env"
         - "{{ devture_systemd_docker_base_systemd_path }}/{{ postgres_backup_identifier }}.service"
 
 - name: Determine whether postgres-backup-local container is stale

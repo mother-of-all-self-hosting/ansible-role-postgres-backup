@@ -19,7 +19,6 @@ postgres_backup_enabled: true
 postgres_backup_identifier: 'postgres-backup'
 
 postgres_backup_base_path: "/{{ postgres_backup_identifier }}"
-postgres_backup_config_path: "{{ postgres_backup_base_path }}/config"
 postgres_backup_data_path: "{{ postgres_backup_base_path }}/data"
 
 postgres_backup_uid: ~
